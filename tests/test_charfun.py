@@ -10,7 +10,7 @@ if os.environ.get("PRUEBA_ORIGINAL"):
 else:
     from src.charfun import esPalindromo
 
-AUTOR = "Denis (GitHub: Denis-2004-01)"  # Pon aquí tu nombre y apellidos
+AUTOR = "Denis Luque Montero (GitHub: Denis-2004-01)"  # Pon aquí tu nombre y apellidos
 print(f"Autor: {AUTOR}", flush=True)
 
 

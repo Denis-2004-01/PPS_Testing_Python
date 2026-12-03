@@ -1,6 +1,6 @@
 # Testing en Python: esPalindromo
 
-**Autor:** Denis (Denis-2004-01)  <!-- Pon aquí tu nombre y apellidos -->
+**Autor:** Denis Luque Montero (Denis-2004-01)
 
 Programa `charfun.py` que pregunta frases al usuario hasta escribir `salir` e indica si son palíndromas, con una suite de tests `unittest`.
 
@@ -51,4 +51,4 @@ _Añade aquí tus capturas, con tu nombre visible en la terminal o en la máquin
 
 ## Repositorio
 
-https://github.com/Denis-2004-01/<nombre-del-repositorio>
+https://github.com/Denis-2004-01/PPS_Testing_Python
